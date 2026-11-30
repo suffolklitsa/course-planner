@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-23",
+ "generated_at": "2026-11-30",
  "sources": [
   {
    "id": "law-course-offerings-2026-27",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/law-course-offerings",
-   "verified_at": "2026-11-23",
-   "fetched_at": "2026-11-23"
+   "verified_at": "2026-11-30",
+   "fetched_at": "2026-11-30"
   },
   {
    "id": "law-fall-day-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-day-block-schedule",
-   "verified_at": "2026-11-23",
-   "fetched_at": "2026-11-23"
+   "verified_at": "2026-11-30",
+   "fetched_at": "2026-11-30"
   },
   {
    "id": "law-fall-evening-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-evening-block-schedule",
-   "verified_at": "2026-11-23",
-   "fetched_at": "2026-11-23"
+   "verified_at": "2026-11-30",
+   "fetched_at": "2026-11-30"
   },
   {
    "id": "law-spring-day-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-day-block-schedule",
-   "verified_at": "2026-11-23",
-   "fetched_at": "2026-11-23"
+   "verified_at": "2026-11-30",
+   "fetched_at": "2026-11-30"
   },
   {
    "id": "law-spring-evening-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-evening-block-schedule",
-   "verified_at": "2026-11-23",
-   "fetched_at": "2026-11-23"
+   "verified_at": "2026-11-30",
+   "fetched_at": "2026-11-30"
   }
  ],
  "terms": [
@@ -17639,7 +17639,7 @@
    "section": "2283-3",
    "title": "Negotiation",
    "credits": 2.0,
-   "delivery": "In-Person",
+   "delivery": "Online Synchronous",
    "division": "Evening",
    "meetings": [
     {
@@ -18744,6 +18744,58 @@
     "Law - Race, Equity and Law"
    ],
    "description": "This seminar introduces current and emerging technologies such as facial recognition technology, deep neural networks, machine learning, algorithmic development, biosignature identification and surveillance and their impact upon privacy, contextual integrity, informational norms, Asilomar principles of ethics, due process, civil liberties and civil rights. In light of deep fakes, spoofing, malevolent AI and coded inequity in the global AI arms race, the seminar will examine in rigorous analytical context possible regulatory frameworks to address issues of bias, explainability, harmlessness, economic impact, and responsibility in AI. Students will complete practice writing assignments and a final paper."
+  },
+  {
+   "id": "2027SP-2233-1",
+   "term": "Spring 2027",
+   "term_code": "2027SP",
+   "course_number": "2233",
+   "section": "2233-1",
+   "title": "Religion and the Law",
+   "credits": 3.0,
+   "delivery": "In-Person",
+   "division": "Day",
+   "meetings": [
+    {
+     "day": "Mon",
+     "start": "14:00",
+     "end": "15:25"
+    },
+    {
+     "day": "Wed",
+     "start": "14:00",
+     "end": "15:25"
+    }
+   ],
+   "start_date": "2027-01-19",
+   "end_date": "2027-05-14",
+   "instructors": [
+    "Patrick Grubel"
+   ],
+   "prerequisites": "Law 156 or LAW 552",
+   "requirements": {
+    "experiential": false,
+    "writing": false,
+    "ma_bar": false,
+    "first_year": false,
+    "clinic_or_internship": false
+   },
+   "areas_of_focus": [
+    {
+     "name": "Diversity and Social Justice",
+     "level": "recommended"
+    },
+    {
+     "name": "Human Rights",
+     "level": "core"
+    }
+   ],
+   "concentrations": [],
+   "tags": [
+    "Law - Perspective Courses (Law)",
+    "Law Areas of Focus - Area of Focus Diversity and Social Justice"
+   ],
+   "description": "Freedom of Religion is the \"first freedom\" protected by the Bill of Rights. But what, exactly, are the content, implications, and foundations of this freedom? This course examines the First Amendment's free exercise and establishment clauses, as well as related federal and state statutes. Although the course focuses on modern Supreme Court cases and legal doctrine, it also addresses the historical and theoretical foundations of religious freedom. Topics to be discussed include, among others, exemptions from generally applicable laws for religious belief and conduct, religious expression and activity in public spaces, religion and public education, public aid to religious institutions, tensions between the free exercise and establishment clauses, religious institutions' claims to legal autonomy, and the challenge of defining \"religion\" for purposes of constitutional law. There will also be limited comparative discussion of the treatment of religious freedom in other legal systems. Grading in the course will be based upon class participation, a few short analytical papers responding to the assigned readings, and a take-home final examination."
   },
   {
    "id": "2027SP-8042-1",
@@ -20180,6 +20232,54 @@
    "concentrations": [],
    "tags": [],
    "description": "This course is designed as a highly interactive experiential learning course focused on developing written and oral advocacy skills in the civil litigation and administrative law context. The course will feature an introductory overview of the workers’ compensation system and use realistic fact patterns as the basis for classroom discussions and exercises. The course will develop practical skills and build an appreciation for the relationship between substantive law and litigation tactics. Students will orally present their claims and defenses at a bench conference, prepare written motions to join claims/parties, participate in a pre-hearing conference to outline the issues for hearing, participate in a mock evidentiary hearing, conduct direct and cross examinations, and prepare written closing arguments. The course will require meaningful class participation, which will count toward students’ final grades. Grading will be based on oral advocacy skills, written assignments, and class participation. Students will receive substantial feedback through in-class verbal critiques and written comments."
+  },
+  {
+   "id": "2027SP-8025-1",
+   "term": "Spring 2027",
+   "term_code": "2027SP",
+   "course_number": "8025",
+   "section": "8025-1",
+   "title": "Trial Advocacy: Civil Rights",
+   "credits": 2.0,
+   "delivery": "In-Person",
+   "division": "Day",
+   "meetings": [
+    {
+     "day": "Thu",
+     "start": "14:00",
+     "end": "15:50"
+    }
+   ],
+   "start_date": "2027-01-19",
+   "end_date": "2027-05-14",
+   "instructors": [
+    "Patrick Grubel"
+   ],
+   "prerequisites": "",
+   "requirements": {
+    "experiential": true,
+    "writing": false,
+    "ma_bar": false,
+    "first_year": false,
+    "clinic_or_internship": false
+   },
+   "areas_of_focus": [
+    {
+     "name": "Personal Injury",
+     "level": "core"
+    },
+    {
+     "name": "Civil Litigation",
+     "level": "core"
+    }
+   ],
+   "concentrations": [
+    "Trial and Appellate Advocacy"
+   ],
+   "tags": [
+    "Law - Civil Litigation Requirement"
+   ],
+   "description": "This course teaches trial advocacy through the lens of civil-rights litigation, with a focus on claims under the federal statute 42 U.S.C. sec. 1983. Students will learn the core skills of the courtroom, including developing a case theory, delivering opening statements and closing arguments, conducting direct and cross examinations, making and responding to objections, and introducing exhibits. Along the way, we will confront challenges specific to civil-rights litigation, such as qualified immunity and limits on the scope of enforceable rights. Classes will combine short lectures with simulated exercises. Every student will have a chance to perform each phase of the trial and receive individualized feedback. Grades will be based on performance during the simulations and short writing assignments developing a case theory and reflecting on students' own performances throughout the semester."
   },
   {
    "id": "2027SP-2500-1",
