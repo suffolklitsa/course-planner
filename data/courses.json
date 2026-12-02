@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-02",
  "sources": [
   {
    "id": "law-course-offerings-2026-27",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/law-course-offerings",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-02"
   },
   {
    "id": "law-fall-day-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-day-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-02"
   },
   {
    "id": "law-fall-evening-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-evening-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-02"
   },
   {
    "id": "law-spring-day-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-day-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-02"
   },
   {
    "id": "law-spring-evening-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-evening-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-02"
   }
  ],
  "terms": [
@@ -17632,90 +17632,6 @@
    "description": "Negotiation is a key skill that all practicing lawyers must have. This course teaches the theory and practice of negotiation in a legal context. Class time will focus on practice in simulations and role-plays, discussion of issues and problems raised by class exercises, analysis of videos, and brief lectures by the professor. Written assignments and grading policies may vary by section. Also available as an Intersession Course."
   },
   {
-   "id": "2027SP-2283-3",
-   "term": "Spring 2027",
-   "term_code": "2027SP",
-   "course_number": "2283",
-   "section": "2283-3",
-   "title": "Negotiation",
-   "credits": 2.0,
-   "delivery": "Online Synchronous",
-   "division": "Evening",
-   "meetings": [
-    {
-     "day": "Tue",
-     "start": "20:00",
-     "end": "21:50"
-    }
-   ],
-   "start_date": "2027-01-19",
-   "end_date": "2027-05-14",
-   "instructors": [
-    "Diana Chiang"
-   ],
-   "prerequisites": "",
-   "requirements": {
-    "experiential": true,
-    "writing": false,
-    "ma_bar": false,
-    "first_year": false,
-    "clinic_or_internship": false
-   },
-   "areas_of_focus": [
-    {
-     "name": "Personal Injury",
-     "level": "recommended"
-    },
-    {
-     "name": "Public Service",
-     "level": "recommended"
-    },
-    {
-     "name": "Bankruptcy",
-     "level": "recommended"
-    },
-    {
-     "name": "Environmental and Energy",
-     "level": "recommended"
-    },
-    {
-     "name": "Real Estate and Land Use",
-     "level": "recommended"
-    },
-    {
-     "name": "Health and Biomedical",
-     "level": "recommended"
-    },
-    {
-     "name": "Labor and Employment",
-     "level": "recommended"
-    },
-    {
-     "name": "Juvenile and Family",
-     "level": "recommended"
-    },
-    {
-     "name": "Civil Litigation",
-     "level": "core"
-    },
-    {
-     "name": "Dispute Resolution",
-     "level": "core"
-    },
-    {
-     "name": "Corporate Finance and Business",
-     "level": "recommended"
-    }
-   ],
-   "concentrations": [
-    "Business Law and Financial Services",
-    "Trial and Appellate Advocacy",
-    "Health and Biomedical"
-   ],
-   "tags": [],
-   "description": "Negotiation is a key skill that all practicing lawyers must have. This course teaches the theory and practice of negotiation in a legal context. Class time will focus on practice in simulations and role-plays, discussion of issues and problems raised by class exercises, analysis of videos, and brief lectures by the professor. Written assignments and grading policies may vary by section. Also available as an Intersession Course."
-  },
-  {
    "id": "2027SP-2283-9",
    "term": "Spring 2027",
    "term_code": "2027SP",
@@ -17734,7 +17650,9 @@
    ],
    "start_date": "2027-01-19",
    "end_date": "2027-05-14",
-   "instructors": [],
+   "instructors": [
+    "Chelsea Kendall"
+   ],
    "prerequisites": "",
    "requirements": {
     "experiential": true,
@@ -17818,6 +17736,90 @@
    "end_date": "2027-05-14",
    "instructors": [
     "Gabriel Teninbaum"
+   ],
+   "prerequisites": "",
+   "requirements": {
+    "experiential": true,
+    "writing": false,
+    "ma_bar": false,
+    "first_year": false,
+    "clinic_or_internship": false
+   },
+   "areas_of_focus": [
+    {
+     "name": "Personal Injury",
+     "level": "recommended"
+    },
+    {
+     "name": "Public Service",
+     "level": "recommended"
+    },
+    {
+     "name": "Bankruptcy",
+     "level": "recommended"
+    },
+    {
+     "name": "Environmental and Energy",
+     "level": "recommended"
+    },
+    {
+     "name": "Real Estate and Land Use",
+     "level": "recommended"
+    },
+    {
+     "name": "Health and Biomedical",
+     "level": "recommended"
+    },
+    {
+     "name": "Labor and Employment",
+     "level": "recommended"
+    },
+    {
+     "name": "Juvenile and Family",
+     "level": "recommended"
+    },
+    {
+     "name": "Civil Litigation",
+     "level": "core"
+    },
+    {
+     "name": "Dispute Resolution",
+     "level": "core"
+    },
+    {
+     "name": "Corporate Finance and Business",
+     "level": "recommended"
+    }
+   ],
+   "concentrations": [
+    "Business Law and Financial Services",
+    "Trial and Appellate Advocacy",
+    "Health and Biomedical"
+   ],
+   "tags": [],
+   "description": "Negotiation is a key skill that all practicing lawyers must have. This course teaches the theory and practice of negotiation in a legal context. Class time will focus on practice in simulations and role-plays, discussion of issues and problems raised by class exercises, analysis of videos, and brief lectures by the professor. Written assignments and grading policies may vary by section. Also available as an Intersession Course."
+  },
+  {
+   "id": "2027SP-2283-3",
+   "term": "Spring 2027",
+   "term_code": "2027SP",
+   "course_number": "2283",
+   "section": "2283-3",
+   "title": "Negotiation WEB",
+   "credits": 2.0,
+   "delivery": "Online Synchronous",
+   "division": "Evening",
+   "meetings": [
+    {
+     "day": "Tue",
+     "start": "20:00",
+     "end": "21:50"
+    }
+   ],
+   "start_date": "2027-01-19",
+   "end_date": "2027-05-14",
+   "instructors": [
+    "Diana Chiang"
    ],
    "prerequisites": "",
    "requirements": {
