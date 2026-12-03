@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02",
+ "generated_at": "2026-12-03",
  "sources": [
   {
    "id": "law-course-offerings-2026-27",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/law-course-offerings",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-03"
   },
   {
    "id": "law-fall-day-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-day-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-03"
   },
   {
    "id": "law-fall-evening-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-evening-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-03"
   },
   {
    "id": "law-spring-day-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-day-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-03"
   },
   {
    "id": "law-spring-evening-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-evening-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-03"
   }
  ],
  "terms": [
@@ -19435,9 +19435,7 @@
    ],
    "start_date": "2027-01-19",
    "end_date": "2027-05-14",
-   "instructors": [
-    "Elbert Robertson"
-   ],
+   "instructors": [],
    "prerequisites": "Student is Law Section 4A Cohort",
    "requirements": {
     "experiential": false,
