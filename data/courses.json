@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03",
+ "generated_at": "2026-12-04",
  "sources": [
   {
    "id": "law-course-offerings-2026-27",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/law-course-offerings",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   {
    "id": "law-fall-day-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-day-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   {
    "id": "law-fall-evening-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-evening-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   {
    "id": "law-spring-day-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-day-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   {
    "id": "law-spring-evening-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-evening-block-schedule",
    "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   }
  ],
  "terms": [
@@ -15530,6 +15530,52 @@
    "description": "Students will learn how to deploy a range of legal advocacy methods to achieve civil rights and civil liberties law reform. Using real-world case studies, students will engage in hands-on learning to design law reform campaigns that integrate litigation, legislation, ballot initiatives, field mobilization, and communications strategies to advance social justice law reform."
   },
   {
+   "id": "2027SP-2339-1",
+   "term": "Spring 2027",
+   "term_code": "2027SP",
+   "course_number": "2339",
+   "section": "2339-1",
+   "title": "Law of War and Armed Conflict",
+   "credits": 2.0,
+   "delivery": "In-Person",
+   "division": "Evening",
+   "meetings": [
+    {
+     "day": "Mon",
+     "start": "18:00",
+     "end": "19:50"
+    }
+   ],
+   "start_date": "2027-01-19",
+   "end_date": "2027-05-14",
+   "instructors": [
+    "GREGG LYSKO"
+   ],
+   "prerequisites": "",
+   "requirements": {
+    "experiential": false,
+    "writing": false,
+    "ma_bar": false,
+    "first_year": false,
+    "clinic_or_internship": false
+   },
+   "areas_of_focus": [
+    {
+     "name": "International",
+     "level": "recommended"
+    },
+    {
+     "name": "Human Rights",
+     "level": "core"
+    }
+   ],
+   "concentrations": [],
+   "tags": [
+    "Law - Perspective Courses (Law)"
+   ],
+   "description": "This course examines the role of the law and the lawyer in alleviating the suffering caused by armed conflict. We will examine the development of the law from ancient times. We will cover the sources of the law of war, including treaties, conventions and customary international law. We will examine the application of the four principles of the law of war: military necessity, humanity, distinction and proportionality. Topics will include international and U.S. response to war crimes, combatant status, terrorism, internal armed conflict and boy soldiers as well as human trafficking and sexual violence as tools of war. We will discuss the role of the operational law judge advocate in combat."
+  },
+  {
    "id": "2027SP-8078-1",
    "term": "Spring 2027",
    "term_code": "2027SP",
@@ -15609,52 +15655,6 @@
    "concentrations": [],
    "tags": [],
    "description": "Many students are unclear about what role in the legal profession they would like to undertake upon graduation. This course is designed to help them conduct research about both them and the legal profession to gain greater clarity about what law practice role might work best for them. More particularly, the course is designed to help them clarify their interests, skills, and values to develop criteria for evaluating their professional opportunities. The students then use those criteria to help them find a good fit in the legal profession by conducting both library and online research on law practice, as well as personal interviews of attorneys in their chosen fields, making an interim presentation of the preliminary results. The students then build on that foundation to evaluate the feasibility of their preferred roles, including preparing a pro-forma cash flow analysis as well as examining some of the non-financial issues involved in conducting a successful law practice. The students also undertake further research on how they might make their most preferred role a reality, including planning next steps to undertake while in law school or after graduation. The course concludes with an oral presentation by the students of their resulting Law Practice Plans to a practicing attorney who has started his own law firm, followed by submission of a more formal written Plan incorporating the results of their research and analysis, including an extensive appendix of journals and other evidence relied upon for their conclusions. Because of the extensive written and other work required for the course, enrollment is limited, there is no examination, and the course is graded pass/fail/honors. For further information, please contact Professor Baker at lbaker@suffolk.edu, or 617-573-8186."
-  },
-  {
-   "id": "2027SP-2339-1",
-   "term": "Spring 2027",
-   "term_code": "2027SP",
-   "course_number": "2339",
-   "section": "2339-1",
-   "title": "Laws of War and Armed Conflict",
-   "credits": 2.0,
-   "delivery": "In-Person",
-   "division": "Evening",
-   "meetings": [
-    {
-     "day": "Mon",
-     "start": "18:00",
-     "end": "19:50"
-    }
-   ],
-   "start_date": "2027-01-19",
-   "end_date": "2027-05-14",
-   "instructors": [
-    "GREGG LYSKO"
-   ],
-   "prerequisites": "",
-   "requirements": {
-    "experiential": false,
-    "writing": false,
-    "ma_bar": false,
-    "first_year": false,
-    "clinic_or_internship": false
-   },
-   "areas_of_focus": [
-    {
-     "name": "International",
-     "level": "recommended"
-    },
-    {
-     "name": "Human Rights",
-     "level": "core"
-    }
-   ],
-   "concentrations": [],
-   "tags": [
-    "Law - Perspective Courses (Law)"
-   ],
-   "description": "This course examines the role of the law and the lawyer in alleviating the suffering caused by armed conflict. We will examine the development of the law from ancient times. We will cover the sources of the law of war, including treaties, conventions and customary international law. We will examine the application of the four principles of the law of war: military necessity, humanity, distinction and proportionality. Topics will include international and U.S. response to war crimes, combatant status, terrorism, internal armed conflict and boy soldiers as well as human trafficking and sexual violence as tools of war. We will discuss the role of the operational law judge advocate in combat."
   },
   {
    "id": "2027SP-2092-1",
@@ -17348,7 +17348,7 @@
    "section": "2843-1",
    "title": "Mental Health Law",
    "credits": 3.0,
-   "delivery": "In-Person",
+   "delivery": "Online Synchronous",
    "division": "Evening",
    "meetings": [
     {
