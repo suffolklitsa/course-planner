@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04",
+ "generated_at": "2026-12-07",
  "sources": [
   {
    "id": "law-course-offerings-2026-27",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/law-course-offerings",
-   "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-04"
+   "verified_at": "2026-12-07",
+   "fetched_at": "2026-12-07"
   },
   {
    "id": "law-fall-day-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-day-block-schedule",
-   "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-04"
+   "verified_at": "2026-12-07",
+   "fetched_at": "2026-12-07"
   },
   {
    "id": "law-fall-evening-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-evening-block-schedule",
-   "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-04"
+   "verified_at": "2026-12-07",
+   "fetched_at": "2026-12-07"
   },
   {
    "id": "law-spring-day-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-day-block-schedule",
-   "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-04"
+   "verified_at": "2026-12-07",
+   "fetched_at": "2026-12-07"
   },
   {
    "id": "law-spring-evening-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-evening-block-schedule",
-   "verified_at": "2026-11-30",
-   "fetched_at": "2026-12-04"
+   "verified_at": "2026-12-07",
+   "fetched_at": "2026-12-07"
   }
  ],
  "terms": [
@@ -15573,7 +15573,7 @@
    "tags": [
     "Law - Perspective Courses (Law)"
    ],
-   "description": "This course examines the role of the law and the lawyer in alleviating the suffering caused by armed conflict. We will examine the development of the law from ancient times. We will cover the sources of the law of war, including treaties, conventions and customary international law. We will examine the application of the four principles of the law of war: military necessity, humanity, distinction and proportionality. Topics will include international and U.S. response to war crimes, combatant status, terrorism, internal armed conflict and boy soldiers as well as human trafficking and sexual violence as tools of war. We will discuss the role of the operational law judge advocate in combat."
+   "description": "This seminar will introduce students to the Law of War/Law of Armed Conflict (LOAC), aka, International Humanitarian Law (IHL), with a focus on jus ad bellum, “right to war” - law governing the just conditions to resort to war or armed conflict, and jus in bello, “justice in war” - law governing how warfare is conducted.  Students will explore the Core Principles of LOAC, and related concepts, along with the evolution of LOAC before surveying selected topics, including: justifications and international rules on the right to armed conflict; defining and categorizing the types of war and armed conflict; conflict and individual (combatant/POW and civilian) status; war crimes; rules of engagement; weapons; military commissions; and the general challenges of asymmetric and irregular warfare in the post 9/11 era."
   },
   {
    "id": "2027SP-8078-1",
