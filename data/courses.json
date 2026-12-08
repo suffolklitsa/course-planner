@@ -10352,7 +10352,9 @@
    ],
    "start_date": "2027-01-19",
    "end_date": "2027-05-14",
-   "instructors": [],
+   "instructors": [
+    "Chelsea Kendall"
+   ],
    "prerequisites": "",
    "requirements": {
     "experiential": true,
@@ -10860,45 +10862,6 @@
    "concentrations": [],
    "tags": [],
    "description": "This course will explore how the law and artificial intelligence (AI) interact. It will survey the role existing and proposed laws do, will, and should play in the creation and use of AI. To ground this exploration, students will gain a deep functional understanding of AI, focusing on the broadest possible meaning of the term—going beyond the use of AI as a moniker for shiny new tech. They will build and work with their own AI tools while engaging with relevant cases, legislation, and regulations. This will include the opportunity to argue as an attorney in one simulated court hearing. There is NO expectation of prior technical or course experience. The class will touch upon issues including, but not limited to, ethical obligations as well as IP, consumer protection, anti-trust, labor, trust, criminal and constitutional law. Upon completion of this course, students should have developed an understanding of the legal and technical landscapes surrounding AI sufficient for them to form considered opinions on open questions of law and AI."
-  },
-  {
-   "id": "2027SP-2076-1",
-   "term": "Spring 2027",
-   "term_code": "2027SP",
-   "course_number": "2076",
-   "section": "2076-1",
-   "title": "Asian Americans and the Law",
-   "credits": 2.0,
-   "delivery": "In-Person",
-   "division": "Day",
-   "meetings": [
-    {
-     "day": "Mon",
-     "start": "16:00",
-     "end": "17:50"
-    }
-   ],
-   "start_date": "2027-01-19",
-   "end_date": "2027-05-14",
-   "instructors": [
-    "Rosa Kim"
-   ],
-   "prerequisites": "",
-   "requirements": {
-    "experiential": false,
-    "writing": false,
-    "ma_bar": false,
-    "first_year": false,
-    "clinic_or_internship": false
-   },
-   "areas_of_focus": [],
-   "concentrations": [],
-   "tags": [
-    "Law - Perspective Courses (Law)",
-    "Law - Race, Equity and Law",
-    "Law - Law Paper"
-   ],
-   "description": "This course examines the legal history and experience of Asian Americans in the U.S., from early immigration and exclusion to anti-Asian violence and discrimination in its many forms. We will focus on landmark cases and other primary sources that reveal the unique trajectory of the Asian American experience within the U.S. legal system and highlight legal and cultural themes that persist in modern times. Two credits, final paper required, meets REAL menu."
   },
   {
    "id": "2027SP-2057-1",
