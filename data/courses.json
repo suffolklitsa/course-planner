@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10",
+ "generated_at": "2026-12-11",
  "sources": [
   {
    "id": "law-course-offerings-2026-27",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/law-course-offerings",
    "verified_at": "2026-12-07",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-11"
   },
   {
    "id": "law-fall-day-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-day-block-schedule",
    "verified_at": "2026-12-07",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-11"
   },
   {
    "id": "law-fall-evening-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-evening-block-schedule",
    "verified_at": "2026-12-07",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-11"
   },
   {
    "id": "law-spring-day-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-day-block-schedule",
    "verified_at": "2026-12-07",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-11"
   },
   {
    "id": "law-spring-evening-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-evening-block-schedule",
    "verified_at": "2026-12-07",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-11"
   }
  ],
  "terms": [
@@ -19292,7 +19292,7 @@
    "start_date": "2027-01-19",
    "end_date": "2027-05-14",
    "instructors": [
-    "Patrick Shin"
+    "Linh Dai"
    ],
    "prerequisites": "Student is Law Section B Cohort",
    "requirements": {
@@ -19319,21 +19319,19 @@
    "division": "Day",
    "meetings": [
     {
-     "day": "Mon",
+     "day": "Tue",
      "start": "14:00",
      "end": "15:50"
     },
     {
-     "day": "Wed",
+     "day": "Thu",
      "start": "14:00",
      "end": "15:50"
     }
    ],
    "start_date": "2027-01-19",
    "end_date": "2027-05-14",
-   "instructors": [
-    "Linh Dai"
-   ],
+   "instructors": [],
    "prerequisites": "Student is Law Section C Cohort",
    "requirements": {
     "experiential": false,
@@ -19461,7 +19459,9 @@
    ],
    "start_date": "2027-01-19",
    "end_date": "2027-05-14",
-   "instructors": [],
+   "instructors": [
+    "Patrick Shin"
+   ],
    "prerequisites": "Student is Law Section 4A Cohort",
    "requirements": {
     "experiential": false,
