@@ -15573,7 +15573,7 @@
    ],
    "prerequisites": "",
    "requirements": {
-    "experiential": false,
+    "experiential": true,
     "writing": false,
     "ma_bar": false,
     "first_year": false,
