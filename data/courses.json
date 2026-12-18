@@ -1,36 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17",
+ "generated_at": "2026-12-18",
  "sources": [
   {
    "id": "law-course-offerings-2026-27",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/law-course-offerings",
    "verified_at": "2026-12-14",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-18"
   },
   {
    "id": "law-fall-day-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-day-block-schedule",
    "verified_at": "2026-12-14",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-18"
   },
   {
    "id": "law-fall-evening-block-schedule-2026",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/fall-evening-block-schedule",
    "verified_at": "2026-12-14",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-18"
   },
   {
    "id": "law-spring-day-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-day-block-schedule",
    "verified_at": "2026-12-14",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-18"
   },
   {
    "id": "law-spring-evening-block-schedule-2027",
    "url": "https://www.suffolk.edu/law/academics-clinics/academic-resources/course-registration/spring-evening-block-schedule",
    "verified_at": "2026-12-14",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-18"
   }
  ],
  "terms": [
@@ -13473,7 +13473,7 @@
    "tags": [
     "Law - Intellectual Property Concentration Requirements."
    ],
-   "description": "This is a survey course designed for students interested in transactional lawyering, the Music Business and the Entertainment Industry. Students will learn how to negotiate by using industry custom deal terms.  Legal issues involving young performers and influencers shall also be stressed in addition to Immersive Entertainment. Requires interactive in-class negotiation and a research paper in lieu of a final exam."
+   "description": "This course is designed as an introduction to the legal, business, creative, and ethical aspects of the practice of law in the film, television, music, publishing, and video game industries, providing an overview of key areas such as contractual practices, personal and intellectual property rights, compensation, and creative control issues. While not a course on copyright or contracts, our focus will include an examination of the interaction between these disciplines and the arts, as well as an exploration of current topics such as grants of rights, duration of copyright, licensing, fair use, exclusivity, merchandising, rights of privacy and publicity, and regulation of entertainment industries."
   },
   {
    "id": "2027SP-2114-1",
@@ -15528,6 +15528,46 @@
    "concentrations": [],
    "tags": [],
    "description": "This course is designed to raise the student's level of awareness of the interaction between the lawyer and client and train the student in the preventive law and counseling functions of law practice. Among topics included are: the initial interview active and passive listening, the reluctant client, decision making, lawyer and client, who's in charge, and selected ethical considerations. Techniques will include extensive role-playing by each student, student observation, and critique by the students and the instructor."
+  },
+  {
+   "id": "2027SP-2091-2",
+   "term": "Spring 2027",
+   "term_code": "2027SP",
+   "course_number": "2091",
+   "section": "2091-2",
+   "title": "Introduction to Construction Law",
+   "credits": 2.0,
+   "delivery": "In-Person",
+   "division": "Day",
+   "meetings": [
+    {
+     "day": "Tue",
+     "start": "16:00",
+     "end": "17:50"
+    }
+   ],
+   "start_date": "2027-01-19",
+   "end_date": "2027-05-14",
+   "instructors": [
+    "John Tangney"
+   ],
+   "prerequisites": "",
+   "requirements": {
+    "experiential": false,
+    "writing": false,
+    "ma_bar": false,
+    "first_year": false,
+    "clinic_or_internship": false
+   },
+   "areas_of_focus": [
+    {
+     "name": "Real Estate and Land Use",
+     "level": "core"
+    }
+   ],
+   "concentrations": [],
+   "tags": [],
+   "description": "The course will focus on understanding traditional components of construction law against the backdrop of a construction project from inception through completion, touching upon common industry legal issues including contracts, safety, risk, disputes and regulatory enforcement, among others.  The class will explore various areas of how the law impacts a project and all the parties involved. The class will also have the opportunity to learn from industry expert guest lecturers and visit two large project job sites in Boston for real life exposure to the challenges of vertical building.  2 credits"
   },
   {
    "id": "2027SP-2942-1",
